@@ -1,0 +1,21 @@
+# Python
+venv/
+.venv/
+build_venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# macOS
+.DS_Store
+
+# Build output
+*.app/
+build/
+dist/
+
+# Release artifacts
+release/
+*.zip
+*.tar.gz
